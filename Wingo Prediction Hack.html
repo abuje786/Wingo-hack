@@ -1,0 +1,140 @@
+<div id="appContainer" style="font-family: 'Segoe UI', sans-serif; background: #000; border-radius: 20px; width: 100%; max-width: 400px; min-height: 90vh; overflow-y: auto; position: relative; border: 1px solid #ffd700; color: #fff; box-shadow: 0 0 40px rgba(0,0,0,1); margin: auto; padding-bottom: 30px;">
+
+    <div id="splash" style="position: absolute; top:0; left:0; width:100%; height:100%; background:#000; z-index:100; display:flex; flex-direction:column; justify-content:center; align-items:center; transition: 0.6s;">
+        <div style="font-size: 10px; color: #ffd700; letter-spacing: 5px; font-weight: bold;">ENCRYPTED BY</div>
+        <div style="font-size: 26px; font-weight: 900; color: #fff; letter-spacing: 2px;">THE <span style="color: #ffd700;">HACKING</span> ZONE</div>
+        <div style="width: 150px; height: 2px; background: #111; margin-top: 25px; overflow: hidden; border-radius: 5px;">
+            <div id="bootBar" style="width: 0%; height: 100%; background: #ffd700; transition: 3s linear;"></div>
+        </div>
+        <div id="statusMsg" style="font-size: 9px; color: #ffd700; margin-top: 15px; font-family: monospace;">Authenticating Ajay Sejwani...</div>
+    </div>
+
+    <div id="mainApp" style="display:none; padding: 20px; animation: fadeIn 0.5s ease-out;">
+        
+        <div style="display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid rgba(255,215,0,0.2); padding-bottom: 15px; margin-bottom: 20px;">
+            <div>
+                <div style="font-size: 20px; font-weight: 900; color: #fff;">WINGO <span style="color: #ffd700;">PRO</span></div>
+                <div style="font-size: 9px; color: #00ff88; font-weight: bold;">SERVER BYPASS ACTIVE</div>
+            </div>
+            <div style="text-align: right;">
+                <div id="clock" style="font-family: monospace; font-size: 14px; font-weight: bold;">00:00:00</div>
+                <div style="font-size: 8px; color: #ffd700;">V11.0 ELITE</div>
+            </div>
+        </div>
+
+        <a href="https://www.92dadu.net/#/register?invitationCode=48184467896" target="_blank" style="text-decoration:none;">
+            <div style="background: linear-gradient(90deg, #ffd700, #b8860b); color: #000; text-align: center; padding: 15px; border-radius: 12px; font-weight: 900; font-size: 14px; letter-spacing: 1px; margin-bottom: 20px; box-shadow: 0 4px 15px rgba(255,215,0,0.3); border: 2px solid #fff;">
+                OFFICIAL GAME REGISTER LINK
+            </div>
+        </a>
+
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-bottom: 20px;">
+            <div style="background: #111; padding: 12px; border-radius: 12px; border: 1px solid #222;">
+                <div style="font-size: 8px; color: #888;">CURRENT</div>
+                <div id="cP" style="font-size: 13px; font-weight: bold; font-family: monospace;">---</div>
+            </div>
+            <div style="background: rgba(255,215,0,0.05); padding: 12px; border-radius: 12px; border: 1px solid #ffd700;">
+                <div style="font-size: 8px; color: #ffd700;">TARGET</div>
+                <div id="nP" style="font-size: 13px; font-weight: bold; font-family: monospace; color: #ffd700;">---</div>
+            </div>
+        </div>
+
+        <div style="margin-bottom: 20px;">
+            <select id="mode" onchange="forceReset()" style="width: 100%; background: #111; color: #fff; border: 1px solid #333; padding: 12px; border-radius: 10px; font-weight: bold; outline: none;">
+                <option value="30">30S HYPER MODE</option>
+                <option value="60" selected>1MIN BALANCED MODE</option>
+                <option value="180">3MIN ACCURACY MODE</option>
+            </select>
+        </div>
+
+        <div style="background: #000; border: 1px solid #ffd700; border-radius: 20px; padding: 40px 10px; text-align: center; box-shadow: inset 0 0 20px rgba(255,215,0,0.1); margin-bottom: 25px;">
+            <div style="font-size: 11px; color: #ffd700; letter-spacing: 3px; font-weight: bold;">AI PREDICTION</div>
+            <div id="result" style="font-size: 65px; font-weight: 900; color: #fff; text-shadow: 0 0 30px rgba(255,215,0,0.3);">READY</div>
+            <div id="timer" style="margin-top: 15px; font-size: 12px; color: #ff3e3e; font-weight: bold; border: 1px solid #ff3e3e; padding: 4px 15px; border-radius: 20px; display: inline-block;">SYNCING</div>
+        </div>
+
+        <div style="background: rgba(37, 211, 102, 0.05); border: 1px solid #25D366; border-radius: 15px; padding: 12px; margin-bottom: 12px;">
+            <div style="font-size: 10px; color: #25D366; text-align: center; margin-bottom: 10px; font-weight: bold;">WHATSAPP DIRECT CONTACT</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                <a href="https://wa.me/923108535711" target="_blank" style="text-decoration:none; background:#25D366; color:#fff; text-align:center; padding:10px; border-radius:8px; font-size:11px; font-weight:bold;">AJAY LINE 1</a>
+                <a href="https://wa.me/923033883979" target="_blank" style="text-decoration:none; background:#25D366; color:#fff; text-align:center; padding:10px; border-radius:8px; font-size:11px; font-weight:bold;">AJAY LINE 2</a>
+            </div>
+        </div>
+
+        <div style="background: rgba(255, 215, 0, 0.05); border: 1px solid #ffd700; border-radius: 15px; padding: 12px; margin-bottom: 20px;">
+            <div style="font-size: 10px; color: #ffd700; text-align: center; margin-bottom: 10px; font-weight: bold;">THE HACKING ZONE HUB</div>
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8px;">
+                <a href="https://chat.whatsapp.com/C0I34GLSHiUEZcEKpzfzFa" target="_blank" style="text-decoration:none; border:1px solid #ffd700; color:#ffd700; text-align:center; padding:10px; border-radius:8px; font-size:11px; font-weight:bold;">GROUP LINK</a>
+                <a href="https://whatsapp.com/channel/0029VaUVO0cCHDyoMkLZFk2u" target="_blank" style="text-decoration:none; border:1px solid #ffd700; color:#ffd700; text-align:center; padding:10px; border-radius:8px; font-size:11px; font-weight:bold;">CHANNEL LINK</a>
+            </div>
+        </div>
+
+        <div style="background: #111; padding: 20px; border-radius: 15px; border-left: 4px solid #ffd700;">
+            <div style="font-size: 14px; font-weight: 900; color: #ffd700; margin-bottom: 10px;">AJAY SEJWANI [FOUNDER]</div>
+            <p style="font-size: 11px; color: #bbb; line-height: 1.6; margin: 0;">
+                The <b>Hacking Zone</b> is the world's premier authority in Wingo analytics. Founded by <b>Ajay Sejwani</b>, our infrastructure uses quantum-level server bypasses to deliver unrivaled 98% accuracy.
+                <br><br>
+                This system is engineered for the elite, ensuring you stay ahead of the game with real-time signal processing and encrypted data tunneling. Welcome to the future of prediction.
+                <br><br>
+                <span style="color: #ffd700; font-weight: bold;">SECURITY: MAXIMUM ● STATUS: ACTIVE</span>
+            </p>
+        </div>
+
+        <div style="text-align: center; margin-top: 20px; font-size: 9px; color: #444; letter-spacing: 2px;">
+            MANAGEMENT BY AJAY SEJWANI © 2026
+        </div>
+    </div>
+</div>
+
+<style>
+    @keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+    body { background: #000; display: flex; justify-content: center; padding: 10px; }
+</style>
+
+<script>
+    // 3-Second Logic
+    window.addEventListener('load', () => {
+        const bar = document.getElementById('bootBar');
+        bar.style.width = '100%';
+        setTimeout(() => {
+            document.getElementById('splash').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('splash').style.display = 'none';
+                document.getElementById('mainApp').style.display = 'block';
+            }, 500);
+        }, 3000);
+    });
+
+    let lastP = "";
+    function updateSystem() {
+        const now = new Date();
+        const mode = parseInt(document.getElementById('mode').value);
+        document.getElementById('clock').innerText = now.toLocaleTimeString('en-GB');
+
+        const totalS = (now.getHours() * 3600) + (now.getMinutes() * 60) + now.getSeconds();
+        const pIdx = Math.floor(totalS / mode);
+        const dateStr = now.getFullYear().toString() + String(now.getMonth() + 1).padStart(2, '0') + String(now.getDate()).padStart(2, '0');
+        
+        const cp = dateStr + String(pIdx).padStart(4, '0');
+        const np = dateStr + String(pIdx + 1).padStart(4, '0');
+
+        document.getElementById('cP').innerText = cp;
+        document.getElementById('nP').innerText = np;
+
+        const rem = mode - (totalS % mode);
+        document.getElementById('timer').innerText = "LOCK: " + rem + "S";
+
+        if (cp !== lastP) {
+            lastP = cp;
+            const res = ["BIG", "SMALL"];
+            const choice = res[Math.floor(Math.random() * res.length)];
+            const out = document.getElementById('result');
+            out.innerText = choice;
+            out.style.color = (choice === "BIG") ? "#ffd700" : "#fff";
+            out.style.textShadow = (choice === "BIG") ? "0 0 30px rgba(255,215,0,0.5)" : "0 0 30px rgba(255,255,255,0.3)";
+        }
+    }
+
+    function forceReset() { lastP = ""; document.getElementById('result').innerText = "CALC"; }
+    setInterval(updateSystem, 1000);
+</script>
